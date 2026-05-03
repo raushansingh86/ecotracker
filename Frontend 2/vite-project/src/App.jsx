@@ -16,10 +16,6 @@ function App() {
   const [isRegistrationOpen, setIsRegistrationOpen] = useState(false);
   const [isLoggedIn, setIsLoggedIn] = useState(false);
   const [isLoginOpen, setIsLoginOpen] = useState(false); 
-
-
-
-  
    const handleLoginSuccess = () => {
     setIsLoggedIn(true);
   };
